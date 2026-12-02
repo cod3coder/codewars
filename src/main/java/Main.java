@@ -1,14 +1,6 @@
-import codewars.CountingDuplicates;
+import codewars.Isogram;
 
-
-void main() {
-
-    String s1 = "aabbcde";
-
-    IO.println(CountingDuplicates.duplicateCount(s1));
-
-
-    // a a b b c d e
-    // a
-
+public static void main(String[] args) {
+    String s1 = "mo0se";
+    Isogram.isIsogram(s1);
 }
