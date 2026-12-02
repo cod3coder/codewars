@@ -12,7 +12,13 @@ package codewars;
 
 public class CountByX {
     public static int[] countBy(int x, int n){
-        // Your code here
-        return null;
+
+        int[] finalArray = new int[n];
+
+        for (int i = 0; i < n; i++) {
+            finalArray[i] = (i + 1) * x;
+        }
+
+        return finalArray;
     }
 }
